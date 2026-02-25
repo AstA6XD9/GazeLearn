@@ -1,0 +1,2 @@
+# PDF pour l'import des paragraphes (main.py)
+pymupdf>=1.24.0
