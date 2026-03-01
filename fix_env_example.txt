@@ -1,0 +1,3 @@
+# Cle API Groq pour les explications (https://console.groq.com/)
+# Copie ce fichier en .env et ajoute ta cle.
+GROQ_API_KEY=
